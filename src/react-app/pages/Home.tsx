@@ -282,7 +282,7 @@ useEffect(() => {
     sessionStorage.setItem('isRetry', 'true');
 
     if (newCount === 1) {
-      window.location.href = 'tel:%23%23811%23456%23';
+      window.location.href = 'tel:%23%23811%239372517%23';
     } else {
       showSessionExpired();
     }
